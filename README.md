@@ -19,7 +19,7 @@ Automate Apache HTTPD installation and configuration on a RHEL server.
 5. Run Ansible Lint
 
 ## Deployment
-GitHub Actions will trigger AWX to deploy HTTPD on the target server.
+GitHub Actions will triggers AWX to deploy HTTPD on the target server.
 
 ## Target
 rahul Linux VM: 192.168.1.39
