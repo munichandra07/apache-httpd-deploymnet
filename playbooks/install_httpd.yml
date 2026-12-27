@@ -1,20 +1,20 @@
-# Main Play
----
-- name: user management
-  hosts: webservers
+---  
+- name: Install and configure HTTPD web server
+  hosts: santosh
   become: true
   gather_facts: true
 
   tasks:
-    - name: create user and add to group
+
+    - name: Verify target OS is RedHat family
       ansible.builtin.assert:
         that:
           - ansible_facts.os_family == "RedHat"
         fail_msg: "This playbook supports RedHat family Linux only."
 
-    - name: create a user 
-      ansible.builtin.group:
-        name: operations
+    - name: Install Apache HTTPD
+      ansible.builtin.dnf:
+        name: httpd
         state: present
 
     - name: Deploy web page
@@ -26,19 +26,12 @@
             <title>HTTPD CI/CD Demo</title>
           </head>
           <body>
-            <h1>User created and add to group</h1>
-            <h1>Helo "{{ansible_facts.hostname}}" Welcome to CI/CD World!!!</h1>
-            <p>user managed by GitHub Actions and AWX.</p>
+            <h1>Apache HTTPD deployed through Ansible CI/CD</h1>
+            <p>Deployment managed by GitHub Actions and AWX.</p>
           </body>
           </html>
         dest: /var/www/html/index.html
         owner: root
         group: root
-        mode: '0644'
 
-    - name: 
-      ansible.builtin.user:
-        name: harika
-        group: operations
-        state: present
         
