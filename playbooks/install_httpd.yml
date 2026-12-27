@@ -6,7 +6,7 @@
   gather_facts: true
 
   tasks:
-    - name: create user and add to group
+    #- name: create user and add to group
       #ansible.builtin.assert:
         #that:
          # - ansible_facts.os_family == "RedHat"
