@@ -1,12 +1,12 @@
 # Main Play
 ---
-- name: Install and configure HTTPD web server
+- name: user management
   hosts: webservers
   become: true
   gather_facts: true
 
   tasks:
-    - name: Verify target OS is RedHat family
+    - name: create user and add to group
       #ansible.builtin.assert:
         #that:
          # - ansible_facts.os_family == "RedHat"
