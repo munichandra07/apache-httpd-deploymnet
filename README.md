@@ -22,5 +22,6 @@ Automate Apache HTTPD installation and configuration on a RHEL server.
 GitHub Actions will trigger AWX to deploy HTTPD on the target server.
 
 ## Target
-Santosh Linux VM: 192.168.1.31
+rahul Linux VM: 192.168.1.39
+tharun Linux VM: 192.168.1.45
 
