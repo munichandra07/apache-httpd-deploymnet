@@ -1,19 +1,19 @@
 ---
-- name: demonstrate the create a user and add to group
-  hosts: [webservers]
+- name: Demonstrate creating a user and adding to a group
+  hosts: webservers
   become: true
   gather_facts: false
 
   tasks:
-    - name: creat a group
+    - name: Create a group
       ansible.builtin.group:
         name: operations
         state: present
 
-    - name: create user and add to group
+    - name: Create user and add to group
       ansible.builtin.user:
         name: harika
         group: operations
         state: present
-...
+---
 
