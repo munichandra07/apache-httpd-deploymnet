@@ -33,5 +33,4 @@
         dest: /var/www/html/index.html
         owner: root
         group: root
-
-        
+        %s/\s\+$//e
