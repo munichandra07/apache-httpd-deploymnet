@@ -1,6 +1,6 @@
 ---  
 - name: Install and configure HTTPD web server
-  hosts: santosh
+  hosts: [webservers]
   become: true
   gather_facts: true
 
