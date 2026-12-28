@@ -1,0 +1,11 @@
+---
+- name: demonstarte a play to execute on awx aftervalidating on github 
+  hosts: [webservers]
+  become: true
+  gather_facts: false
+  tasks:
+    - name: first task
+      ansible.builtin.dnf:
+        name: nginx
+        state: absent
+...
