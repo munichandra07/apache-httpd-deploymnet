@@ -8,9 +8,9 @@
       ansible.builtin.group:
         name: operations
         state: present
+
     - name: Create user and add to group
       ansible.builtin.user:
         name: harika
         group: operations
         state: present
-...
