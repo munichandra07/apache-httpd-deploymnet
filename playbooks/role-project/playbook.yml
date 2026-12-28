@@ -1,0 +1,7 @@
+---
+- name: Deploy HTTPD using role
+  hosts: all
+  become: true
+
+  roles:
+    - httpd

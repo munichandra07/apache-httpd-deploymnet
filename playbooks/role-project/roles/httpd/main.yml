@@ -1,0 +1,5 @@
+---
+- name: Install HTTPD
+  ansible.builtin.dnf:
+    name: httpd
+    state: present

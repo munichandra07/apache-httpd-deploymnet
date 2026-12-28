@@ -1,0 +1,10 @@
+---
+- name: Install HTTPD
+  ansible.builtin.dnf:
+    name: httpd
+    state: present
+- name: Start HTTPD
+  ansible.builtin.service:
+    name: httpd
+    state: started
+    enabled: true
