@@ -9,7 +9,7 @@
         name: operations
         state: present
 
-    - name: Create user and add to group
+    - name: Create user and add to the group
       ansible.builtin.user:
         name: harika
         group: operations
