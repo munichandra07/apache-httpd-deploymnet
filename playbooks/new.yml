@@ -15,5 +15,5 @@
         name: harika
         group: operations
         state: present
----
+...
 
