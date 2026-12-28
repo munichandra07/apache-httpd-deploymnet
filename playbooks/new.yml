@@ -3,17 +3,14 @@
   hosts: webservers
   become: true
   gather_facts: false
-
   tasks:
     - name: Create a group
       ansible.builtin.group:
         name: operations
         state: present
-
     - name: Create user and add to group
       ansible.builtin.user:
         name: harika
         group: operations
         state: present
 ...
-
