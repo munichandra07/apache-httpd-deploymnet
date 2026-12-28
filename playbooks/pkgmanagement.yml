@@ -6,5 +6,5 @@
   tasks:
     - name: first task
       ansible.builtin.dnf:
-        name: nginx
-        state: absent
+       name: nginx
+       state: absent
