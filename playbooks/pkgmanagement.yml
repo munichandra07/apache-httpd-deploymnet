@@ -1,5 +1,5 @@
 ---
-- name: demonstarte a play to execute on awx aftervalidating on github 
+- name: demonstarte a play to execute on awx aftervalidating on github
   hosts: [webservers]
   become: true
   gather_facts: false
